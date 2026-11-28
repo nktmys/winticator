@@ -3,7 +3,7 @@ module github.com/nktmys/winticator
 go 1.27.4
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	github.com/go-vgo/robotgo v1.3.8
 	github.com/google/uuid v1.6.0
 	github.com/makiuchi-d/gozxing v0.1.1
